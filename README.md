@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Bhagavan Reddy
 
-🚀 **BTech 3rd Year | AI Engineer & Backend Developer**
+🚀 **BTech 4rd Year | AI Engineer & Backend Developer**
 ⚡ Building intelligent, real-world systems — AI assistants, computer vision, and scalable backends
 
 ### 🌐 [**→ View My Portfolio ←**](https://bhagavanreddy.vercel.app/)
